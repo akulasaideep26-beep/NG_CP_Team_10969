@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="soft-lavender">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MediTrack Care – Sign In &amp; Registration</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/meditrack-icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Noto+Sans+Bengali:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Kannada:wght@400;600;700&family=Noto+Sans+Malayalam:wght@400;600;700&family=Noto+Sans+Tamil:wght@400;600;700&family=Noto+Sans+Telugu:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/themes.css" />
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/components.css" />
+  <link rel="stylesheet" href="/css/responsive.css" />
+</head>
+<body>
+  <div class="auth-page">
+    <div class="auth-shell">
+      <div class="auth-topbar">
+        <a href="/" class="auth-back-link">← Back to Landing</a>
+        <span class="auth-portal-badge">Secure Healthcare Portal</span>
+      </div>
+
+      <main class="auth-card">
+        <div class="auth-icon-badge">
+          <img src="/assets/meditrack-icon.png" alt="MediTrack" />
+        </div>
+
+        <h1 class="auth-heading">Welcome to MediTrack</h1>
+        <p class="auth-subtext">Select your role to Sign In or Create a New Account.</p>
+
+        <!-- Role Selection -->
+        <div class="auth-role-grid" role="tablist" aria-label="Select Role">
+          <button type="button" class="auth-role-card active" data-login-role="patient" aria-selected="true">
+            <span class="auth-role-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="10" fill="#FDE68A" />
+                <circle cx="9.2" cy="10.2" r="1.1" fill="#78350F" />
+                <circle cx="14.8" cy="10.2" r="1.1" fill="#78350F" />
+                <path d="M9 14.5C9.8 15.8 10.9 16.4 12 16.4C13.1 16.4 14.2 15.8 15 14.5" stroke="#78350F" stroke-width="1.6" stroke-linecap="round" />
+                <path d="M7.5 7.5C8.8 5.8 10.6 5.2 12 5.2C13.4 5.2 15.2 5.8 16.5 7.5" stroke="#D97706" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+            </span>
+            <span class="auth-role-title">Patient</span>
+            <span class="auth-role-desc">Track my medicines &amp; meals.</span>
+          </button>
+
+          <button type="button" class="auth-role-card" data-login-role="caregiver" aria-selected="false">
+            <span class="auth-role-icon" aria-hidden="true">
+              <i data-lucide="stethoscope" style="width:17px;height:17px;"></i>
+            </span>
+            <span class="auth-role-title">Caregiver &amp; Doctor</span>
+            <span class="auth-role-desc">Family caregiver / Physician.</span>
+          </button>
+        </div>
+
+        <!-- Horizontal Purple Segmented Auth Tabs -->
+        <div class="auth-segmented-tabs" id="authSegmentedTabs">
+          <button type="button" class="auth-seg-btn active" data-auth-tab="login">Sign In</button>
+          <button type="button" class="auth-seg-btn" data-auth-tab="register">Register (New User)</button>
+        </div>
+
+        <div id="authAlert" class="alert-box hidden" style="margin-bottom:12px;font-size:0.78rem;padding:10px 12px;"></div>
+
+        <!-- Sign In Form -->
+        <form id="loginForm" class="auth-form-stack" novalidate>
+          <div>
+            <label class="form-label" for="loginEmail">Email Address or Phone</label>
+            <input class="form-control" id="loginEmail" type="text" required autocomplete="username" placeholder="patient@example.com or phone" />
+          </div>
+          <div>
+            <div class="auth-label-row">
+              <label class="form-label" for="loginPassword">Password</label>
+              <button type="button" id="forgotPasswordLink" class="auth-inline-link">Forgot Password?</button>
+            </div>
+            <input class="form-control" id="loginPassword" type="password" required autocomplete="current-password" placeholder="Enter your password" />
+          </div>
+          <button type="submit" id="loginSubmitBtn" class="auth-submit-btn">Sign In as Patient →</button>
+        </form>
+
+        <!-- Registration Form -->
+        <form id="registerForm" class="auth-form-stack hidden" novalidate>
+          <div>
+            <label class="form-label" for="regFullName">Full Name *</label>
+            <input class="form-control" id="regFullName" type="text" required placeholder="e.g., Sita Ramamurthy" />
+          </div>
+          <div>
+            <label class="form-label" for="regEmail">Email Address *</label>
+            <input class="form-control" id="regEmail" type="email" required placeholder="name@example.com" />
+          </div>
+          <div class="auth-field-row">
+            <div>
+              <label class="form-label" for="regPhone">Phone Number *</label>
+              <input class="form-control" id="regPhone" type="tel" required placeholder="+91 98480 00000" />
+            </div>
+            <div>
+              <label class="form-label" for="regAge">Age</label>
+              <input class="form-control" id="regAge" type="number" min="1" max="120" placeholder="e.g., 68" />
+            </div>
+          </div>
+          <div class="auth-field-row">
+            <div>
+              <label class="form-label" for="regRole">Account Role *</label>
+              <select class="form-control" id="regRole">
+                <option value="patient">Patient</option>
+                <option value="caregiver">Caregiver &amp; Doctor</option>
+              </select>
+            </div>
+            <div>
+              <label class="form-label" for="regLang">Preferred Language</label>
+              <select class="form-control" id="regLang"></select>
+            </div>
+          </div>
+          <div>
+            <label class="form-label" for="regPassword">Password (min 8 chars) *</label>
+            <input class="form-control" id="regPassword" type="password" required minlength="8" placeholder="Choose a strong password" />
+          </div>
+          <button type="submit" id="registerSubmitBtn" class="auth-submit-btn">Create Account as Patient →</button>
+        </form>
+
+        <!-- Forgot Password Form -->
+        <form id="forgotForm" class="auth-form-stack hidden" novalidate>
+          <div>
+            <label class="form-label" for="forgotEmail">Registered Email Address</label>
+            <input class="form-control" id="forgotEmail" type="email" required placeholder="Enter your account email" />
+          </div>
+          <button type="submit" class="auth-submit-btn">Request Password Reset Token →</button>
+          <div class="auth-footer-links">
+            <button type="button" class="auth-inline-link" data-auth-tab="login">← Back to Sign In</button>
+            <button type="button" class="auth-inline-link" data-auth-tab="reset">Have Reset Token?</button>
+          </div>
+        </form>
+
+        <!-- Reset Password Form -->
+        <form id="resetForm" class="auth-form-stack hidden" novalidate>
+          <div>
+            <label class="form-label" for="resetToken">Reset Token</label>
+            <input class="form-control" id="resetToken" type="text" required placeholder="Paste reset token" />
+          </div>
+          <div>
+            <label class="form-label" for="resetNewPassword">New Password (min 8 chars)</label>
+            <input class="form-control" id="resetNewPassword" type="password" required minlength="8" placeholder="Enter new password" />
+          </div>
+          <button type="submit" class="auth-submit-btn">Update Password →</button>
+          <div class="auth-footer-links">
+            <button type="button" class="auth-inline-link" data-auth-tab="login">← Back to Sign In</button>
+            <button type="button" class="auth-inline-link" data-auth-tab="forgot">Request Token</button>
+          </div>
+        </form>
+      </main>
+    </div>
+  </div>
+
+  <script src="/vendor/lucide/lucide.min.js"></script>
+  <script type="module" src="/js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="soft-lavender">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MediTrack – Care That Connects</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/meditrack-icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Noto+Sans+Bengali:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Kannada:wght@400;600;700&family=Noto+Sans+Malayalam:wght@400;600;700&family=Noto+Sans+Tamil:wght@400;600;700&family=Noto+Sans+Telugu:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/themes.css" />
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/components.css" />
+  <link rel="stylesheet" href="/css/responsive.css" />
+  <link rel="stylesheet" href="/css/landing.css" />
+</head>
+<body class="landing-body">
+  <!-- Floating Pill Navigation Bar -->
+  <header class="cinematic-nav-wrap">
+    <div class="cinematic-nav-pill">
+      <a href="#home" class="cinematic-brand" aria-label="MediTrack Home">
+        <span class="cinematic-brand-badge">
+          <img src="/assets/meditrack-icon.png" alt="MediTrack" />
+        </span>
+        <span class="cinematic-brand-name" id="navAppName">MEDITRACK</span>
+      </a>
+
+      <nav class="cinematic-nav-links" aria-label="Main Navigation">
+        <a href="#home" class="is-active" data-nav-section="home">Home</a>
+        <a href="#features" data-nav-section="features">Features</a>
+        <a href="#family-care" data-nav-section="family-care">Family Care</a>
+        <a href="#how-it-works" data-nav-section="how-it-works">How It Works</a>
+      </nav>
+
+      <div class="cinematic-nav-actions">
+        <select id="landingLangSelect" class="cinematic-lang-select" aria-label="Preferred Language"></select>
+        <div class="dropdown-anchor">
+          <button type="button" id="landingThemeBtn" class="cinematic-theme-btn" aria-label="Switch Theme" title="Switch Theme">
+            <i data-lucide="palette" style="width:15px;height:15px;"></i>
+          </button>
+          <div id="landingThemeMenu" class="popover-menu hidden">
+            <button type="button" class="popover-item" data-landing-theme="soft-lavender">Soft Lavender Care</button>
+            <button type="button" class="popover-item" data-landing-theme="modern-clinical">Modern Clinical Blue</button>
+            <button type="button" class="popover-item" data-landing-theme="mint-healthcare">Mint Healthcare</button>
+            <button type="button" class="popover-item" data-landing-theme="dark-premium">Dark Premium Medical</button>
+          </div>
+        </div>
+        <a href="/index.html" class="cinematic-signin-link">Sign In</a>
+        <a href="/index.html?tab=register" id="getStartedBtn" data-intro-start class="cinematic-cta-navy">Get Started</a>
+      </div>
+
+      <button type="button" id="mobileMenuBtn" class="cinematic-mobile-toggle" aria-label="Toggle Menu" aria-expanded="false">
+        <i data-lucide="menu" style="width:20px;height:20px;"></i>
+      </button>
+    </div>
+
+    <div id="mobileNavDrawer" class="cinematic-mobile-drawer hidden">
+      <a href="#home">Home</a>
+      <a href="#features">Features</a>
+      <a href="#family-care">Family Care</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="/index.html">Sign In</a>
+      <a href="/index.html?tab=register" data-intro-start class="cinematic-cta-navy" style="text-align:center;">Get Started</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- SECTION 1: HERO -->
+    <section id="home" class="cinematic-hero">
+      <div class="landing-container hero-split-layout">
+        <div class="hero-left-col">
+          <div class="hero-eyebrow gs-hero-el">
+            <span class="eyebrow-mint-bar"></span>
+            <span>EVERYDAY CARE, MADE SIMPLER</span>
+          </div>
+
+          <h1 class="hero-headline gs-hero-el">
+            <span class="headline-dark">Never miss a medicine.</span><br />
+            <span class="headline-sky">Never miss a moment of care.</span>
+          </h1>
+
+          <p class="hero-lead gs-hero-el">
+            Simple medicine reminders help you stay on track and keep family connected.
+          </p>
+
+          <div class="hero-btn-group gs-hero-el">
+            <a href="/index.html?tab=register" data-intro-start class="btn-hero-navy">
+              <span>Get Started</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <a href="#features" class="btn-hero-outline">
+              <span class="play-circle-sky"><i data-lucide="play" style="width:12px;height:12px;fill:currentColor;"></i></span>
+              <span>See How It Works</span>
+            </a>
+          </div>
+
+          <div class="hero-peace-row gs-hero-el">
+            <div class="hero-initials-stack" aria-hidden="true">
+              <span style="background:#EFF6FF;color:#1D4ED8;">L</span>
+              <span style="background:#ECFDF5;color:#047857;">A</span>
+              <span style="background:#FEF3C7;color:#B45309;">R</span>
+            </div>
+            <div>
+              <div style="font-weight:700;font-size:0.78rem;color:#0F2544;">Peace of mind</div>
+              <div style="font-size:0.7rem;color:#64748B;">MediTrack — Care That Connects.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Realistic Tilted Smartphone Mockup + Floating Cards -->
+        <div class="hero-right-col">
+          <div class="orbital-rings" aria-hidden="true">
+            <span class="ring-outer"></span>
+            <span class="ring-inner"></span>
+          </div>
+
+          <div class="hero-phone-stage gs-hero-phone">
+            <div class="hero-phone-frame">
+              <div class="phone-notch" aria-hidden="true"></div>
+              <div class="phone-screen-body">
+                <div class="phone-top-row">
+                  <div>
+                    <div style="font-size:0.68rem;color:#64748B;">Good morning</div>
+                    <div style="font-size:1.05rem;font-weight:800;color:#0F2544;">MediTrack</div>
+                  </div>
+                  <div class="phone-avatar-pill">RS</div>
+                </div>
+
+                <div class="phone-highlight-card">
+                  <div class="phone-check-square"><i data-lucide="check" style="width:14px;height:14px;"></i></div>
+                  <div>
+                    <div style="font-size:0.65rem;color:#64748B;font-weight:600;">Morning reminder</div>
+                    <div style="font-size:0.86rem;font-weight:700;color:#0F2544;line-height:1.25;">Time for your medicine</div>
+                    <div style="font-size:0.68rem;color:#64748B;margin-top:2px;">8:00 AM</div>
+                  </div>
+                </div>
+
+                <div class="phone-section-row">
+                  <span style="font-weight:700;color:#0F2544;font-size:0.74rem;">Today</span>
+                  <span style="color:#94A3B8;font-size:0.68rem;">3 medicines</span>
+                </div>
+
+                <div class="phone-med-list">
+                  <div class="phone-med-item">
+                    <span class="med-sq med-sq-blue"><i data-lucide="pill" style="width:13px;height:13px;"></i></span>
+                    <div class="med-info">
+                      <strong>Vitamin D</strong>
+                      <span>8:00 AM</span>
+                    </div>
+                    <span class="med-status-taken">Taken</span>
+                  </div>
+                  <div class="phone-med-item">
+                    <span class="med-sq med-sq-mint"><i data-lucide="pill" style="width:13px;height:13px;"></i></span>
+                    <div class="med-info">
+                      <strong>Lisinopril</strong>
+                      <span>12:30 PM</span>
+                    </div>
+                    <span class="med-status-upcoming">Upcoming</span>
+                  </div>
+                  <div class="phone-med-item">
+                    <span class="med-sq med-sq-coral"><i data-lucide="pill" style="width:13px;height:13px;"></i></span>
+                    <div class="med-info">
+                      <strong>Metformin</strong>
+                      <span>8:00 PM</span>
+                    </div>
+                    <span class="med-status-upcoming">Upcoming</span>
+                  </div>
+                </div>
+
+                <button type="button" id="heroMarkTakenMockBtn" class="phone-cta-blue">
+                  <span>Mark as Taken</span>
+                  <span class="cta-tick-circle">✓</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="float-badge float-badge-top gs-float-badge">
+              <span class="float-badge-icon mint"><i data-lucide="check" style="width:14px;height:14px;"></i></span>
+              <div>
+                <div style="font-weight:700;font-size:0.76rem;color:#0F2544;" id="heroFloatStatusTitle">Reminder completed</div>
+                <div style="font-size:0.68rem;color:#64748B;" id="heroFloatStatusSub">Vitamin D • 8:04 AM</div>
+              </div>
+            </div>
+
+            <div class="float-badge float-badge-bottom gs-float-badge">
+              <span class="float-badge-icon coral"><i data-lucide="heart" style="width:13px;height:13px;fill:currentColor;"></i></span>
+              <div>
+                <div style="font-weight:700;font-size:0.76rem;color:#0F2544;">Dad is on track</div>
+                <div style="font-size:0.68rem;color:#64748B;">Family update</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: FEATURES (Exact 2-Card Layout matching Screenshots 1 & 4) -->
+    <section id="features" class="cinematic-section bg-white-clean">
+      <div class="landing-container">
+        <div class="section-intro gs-fade-up">
+          <h2>
+            <span class="headline-dark">A clearer way to follow</span>
+            <span class="headline-sky"> your<br />routine.</span>
+          </h2>
+          <p>Keep daily medicine reminders easy to see and simple to understand.</p>
+        </div>
+
+        <div class="ref-two-cards-grid">
+          <!-- Card 01: Gentle reminders + Phone Mockup -->
+          <article class="ref-feature-card gs-slide-left">
+            <div class="ref-card-num">01</div>
+            <h3>Gentle reminders</h3>
+            <p class="ref-card-desc">Know what to take and when, without the clutter.</p>
+
+            <div class="ref-phone-peek-wrap">
+              <div class="ref-phone-frame">
+                <div class="phone-notch" aria-hidden="true"></div>
+                <div class="ref-phone-screen">
+                  <div class="ref-phone-head">
+                    <strong>My medicines</strong>
+                    <span style="color:#94A3B8;font-weight:700;">•••</span>
+                  </div>
+                  <div class="ref-day-strip">
+                    <span>Mon</span>
+                    <span class="day-active">Tue</span>
+                    <span>Wed</span>
+                    <span>Thu</span>
+                    <span>Fri</span>
+                  </div>
+                  <div class="ref-date-sub">Tuesday, 20 August</div>
+                  <div class="ref-slot-list">
+                    <div class="ref-slot-card">
+                      <span class="med-sq med-sq-blue"><i data-lucide="pill" style="width:12px;height:12px;"></i></span>
+                      <div class="ref-slot-text">
+                        <small>Morning · 8:00 AM</small>
+                        <strong>Vitamin D</strong>
+                      </div>
+                      <span class="ref-tick-mint">✓</span>
+                    </div>
+                    <div class="ref-slot-card">
+                      <span class="med-sq med-sq-mint"><i data-lucide="pill" style="width:12px;height:12px;"></i></span>
+                      <div class="ref-slot-text">
+                        <small>Afternoon · 12:30 PM</small>
+                        <strong>Lisinopril</strong>
+                      </div>
+                      <span class="ref-dot-soft">○</span>
+                    </div>
+                    <div class="ref-slot-card">
+                      <span class="med-sq med-sq-coral"><i data-lucide="pill" style="width:12px;height:12px;"></i></span>
+                      <div class="ref-slot-text">
+                        <small>Evening · 8:00 PM</small>
+                        <strong>Metformin</strong>
+                      </div>
+                      <span class="ref-dot-soft">○</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 02: See steady progress + Weekly Chart Card -->
+          <article class="ref-feature-card gs-slide-right">
+            <div class="ref-card-num">02</div>
+            <h3>See steady progress</h3>
+            <p class="ref-card-desc">Small moments of consistency, clearly visible.</p>
+
+            <div class="ref-progress-peek-wrap">
+              <div class="ref-progress-sheet">
+                <div class="ref-progress-head">
+                  <div>
+                    <small>This week</small>
+                    <strong>August 19–25</strong>
+                  </div>
+                  <div class="ref-ring-84" aria-label="84 percent consistency">
+                    <svg width="46" height="46" viewBox="0 0 46 46">
+                      <circle cx="23" cy="23" r="18" fill="none" stroke="#E2EEF7" stroke-width="4" />
+                      <circle cx="23" cy="23" r="18" fill="none" stroke="#86EFAC" stroke-width="4" stroke-dasharray="95 113" stroke-linecap="round" transform="rotate(-90 23 23)" />
+                    </svg>
+                    <span>84%</span>
+                  </div>
+                </div>
+
+                <div class="ref-bars-chart" aria-hidden="true">
+                  <div class="bar-col"><span style="height:68%;"></span><label>M</label></div>
+                  <div class="bar-col"><span style="height:82%;"></span><label>T</label></div>
+                  <div class="bar-col"><span style="height:86%;"></span><label>W</label></div>
+                  <div class="bar-col"><span style="height:80%;"></span><label>T</label></div>
+                  <div class="bar-col is-highlight"><span style="height:76%;"></span><label>F</label></div>
+                  <div class="bar-col"><span style="height:48%;"></span><label>S</label></div>
+                  <div class="bar-col"><span style="height:56%;"></span><label>S</label></div>
+                </div>
+
+                <div class="ref-stats-strip">
+                  <div class="ref-stat-box">
+                    <small><i class="dot-c mint"></i> Completed</small>
+                    <strong>18</strong>
+                  </div>
+                  <div class="ref-stat-box">
+                    <small><i class="dot-c sky"></i> Upcoming</small>
+                    <strong>4</strong>
+                  </div>
+                  <div class="ref-stat-box">
+                    <small><i class="dot-c coral"></i> Missed</small>
+                    <strong>2</strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: FAMILY CARE (Exact Split Match to Screenshot 3) -->
+    <section id="family-care" class="cinematic-section bg-pale-sky">
+      <div class="landing-container ref-family-grid">
+        <!-- Left: Soft Orbital Dome + Family Circle Phone + Toast -->
+        <div class="ref-family-visual gs-family-left">
+          <div class="ref-family-aura">
+            <div class="ref-family-phone">
+              <div class="phone-notch" aria-hidden="true"></div>
+              <div class="ref-family-screen">
+                <div style="font-size:0.62rem;color:#64748B;font-weight:700;">Family Circle</div>
+                <div class="ref-profile-chip-card">
+                  <span class="ref-chip-avatar">D</span>
+                  <div style="flex:1;">
+                    <strong style="font-size:0.74rem;color:#0F2544;">Dad</strong>
+                  </div>
+                  <span class="ref-online-dot"></span>
+                </div>
+                <div class="ref-completed-chip-card">
+                  <span class="ref-tick-mint">✓</span>
+                  <div>
+                    <small style="font-size:0.58rem;color:#64748B;display:block;">Morning dose</small>
+                    <strong style="font-size:0.72rem;color:#0F2544;">Completed</strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="ref-family-toast gs-float-badge">
+              <span class="float-badge-icon mint"><i data-lucide="check" style="width:14px;height:14px;"></i></span>
+              <div>
+                <small style="display:block;font-size:0.62rem;color:#64748B;">Family update</small>
+                <strong style="font-size:0.76rem;color:#0F2544;">Dad marked his medicine as taken.</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Copy + 3 Numbered Rows -->
+        <div class="ref-family-copy gs-family-right">
+          <div class="hero-eyebrow" style="margin-bottom:14px;">
+            <span class="eyebrow-mint-bar" style="background:#5599C6;"></span>
+            <span>FAMILY CONNECTION</span>
+          </div>
+
+          <h2 class="ref-family-title">
+            <span class="headline-dark">Care can travel,</span><br />
+            <span class="headline-sky">even when family cannot.</span>
+          </h2>
+
+          <p class="ref-family-lead">
+            Stay close to the people you care about, even when you live far apart.
+          </p>
+
+          <div class="ref-steps-list">
+            <div class="ref-step-row">
+              <span class="ref-step-num">01</span>
+              <div>
+                <strong>Share simple updates</strong>
+                <p>Keep family informed of completed reminders.</p>
+              </div>
+            </div>
+            <div class="ref-step-row">
+              <span class="ref-step-num">02</span>
+              <div>
+                <strong>Invite with ease</strong>
+                <p>Build a private circle for the people you trust.</p>
+              </div>
+            </div>
+            <div class="ref-step-row">
+              <span class="ref-step-num">03</span>
+              <div>
+                <strong>Feel reassured</strong>
+                <p>Turn small updates into everyday peace of mind.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: HOW IT WORKS / REASSURANCE (3-Card Bento matching Screenshot 2 — ZERO Elder Photos) -->
+    <section id="how-it-works" class="cinematic-section bg-white-clean">
+      <div class="landing-container">
+        <div class="section-intro gs-fade-up">
+          <h2>
+            <span class="headline-dark">More reassurance in</span>
+            <span class="headline-sky"> everyday<br />moments.</span>
+          </h2>
+        </div>
+
+        <div class="ref-bento-3col">
+          <!-- Card 1: A calmer routine -->
+          <article class="ref-bento-card gs-how-card">
+            <div class="ref-bento-stage stage-blue">
+              <div class="minimal-glass-water" aria-hidden="true">
+                <div class="glass-rim"></div>
+                <div class="glass-water"></div>
+              </div>
+              <div class="minimal-tilt-phone">
+                <div class="minimal-phone-body">
+                  <small style="font-size:0.56rem;color:#64748B;">8:00 AM</small>
+                  <strong style="font-size:0.76rem;color:#0F2544;display:block;margin-top:2px;">Good morning</strong>
+                  <span style="font-size:0.6rem;color:#64748B;display:block;margin-bottom:16px;">Time for your medicine</span>
+                  <div class="minimal-phone-btn">Mark as taken</div>
+                </div>
+              </div>
+            </div>
+            <div class="ref-bento-meta">
+              <span class="ref-num-circle">1</span>
+              <div>
+                <h3>A calmer routine</h3>
+                <p>One clear reminder at the right moment.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: More time together (Clean Calm Daylight Scene — NO elderly photos/people!) -->
+          <article class="ref-bento-card gs-how-card">
+            <div class="ref-bento-stage stage-sage">
+              <div class="stage-warm-sun" aria-hidden="true"></div>
+              <div class="minimal-calm-table-scene">
+                <div class="calm-checklist-pill">
+                  <span class="calm-check-dot">✓</span>
+                  <div>
+                    <strong>Morning Routine Complete</strong>
+                    <small>All scheduled doses checked</small>
+                  </div>
+                </div>
+                <div class="calm-table-icons" aria-hidden="true">
+                  <div class="calm-cup-box">
+                    <i data-lucide="coffee" style="width:18px;height:18px;color:#047857;"></i>
+                  </div>
+                  <div class="calm-leaf-box">
+                    <i data-lucide="sprout" style="width:18px;height:18px;color:#059669;"></i>
+                  </div>
+                  <div class="calm-sun-box">
+                    <i data-lucide="sun" style="width:18px;height:18px;color:#D97706;"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="ref-bento-meta">
+              <span class="ref-num-circle">2</span>
+              <div>
+                <h3>More time together</h3>
+                <p>Spend less energy remembering and checking.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3: Care, shared -->
+          <article class="ref-bento-card gs-how-card">
+            <div class="ref-bento-stage stage-mint">
+              <div class="shared-orbit-diagram">
+                <div class="orbit-circle-line"></div>
+                <div class="orbit-node node-top">
+                  <span class="orbit-avatar av-sky">RS</span>
+                  <small>Ravi</small>
+                </div>
+                <div class="orbit-node node-left">
+                  <span class="orbit-avatar av-sand">D</span>
+                  <small>Dad</small>
+                </div>
+                <div class="orbit-node node-right">
+                  <span class="orbit-avatar av-mint">S</span>
+                  <small>Sara</small>
+                </div>
+              </div>
+            </div>
+            <div class="ref-bento-meta">
+              <span class="ref-num-circle">3</span>
+              <div>
+                <h3>Care, shared</h3>
+                <p>Thoughtful updates keep everyone in the loop.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: FINAL SKY-BLUE BRAND REVEAL CARD -->
+    <section class="final-brand-reveal-section">
+      <div class="landing-container">
+        <div class="final-blue-card gs-brand-card">
+          <div class="final-blue-left">
+            <h2 class="final-blue-title">Stay on track.<br />Stay<br />connected.</h2>
+            <p class="final-blue-subtitle">A simple step toward calmer routines and closer care.</p>
+            <a href="/index.html?tab=register" data-intro-start class="btn-final-white">
+              <span>Get Started</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+
+          <div class="final-blue-right">
+            <div class="final-phone-peek gs-brand-phone">
+              <div class="final-phone-notch" aria-hidden="true"></div>
+              <div class="final-phone-screen">
+                <div class="final-phone-brand">
+                  <span class="cinematic-brand-badge" style="width:26px;height:26px;border-radius:7px;padding:3px;">
+                    <img src="/assets/meditrack-icon.png" alt="MediTrack" />
+                  </span>
+                  <span>MEDITRACK</span>
+                </div>
+
+                <div class="final-phone-plus-box" aria-hidden="true">+</div>
+
+                <div class="final-phone-bottom">
+                  <div class="final-phone-tagline">
+                    <strong>CARE THAT</strong><br />
+                    <span>CONNECTS.</span>
+                  </div>
+                  <div class="final-phone-tick">✓</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="cinematic-footer">
+    <div class="landing-container cinematic-footer-inner">
+      <a href="#home" class="cinematic-brand">
+        <span class="cinematic-brand-badge" style="width:28px;height:28px;border-radius:8px;padding:3px;">
+          <img src="/assets/meditrack-icon.png" alt="MediTrack" />
+        </span>
+        <span class="cinematic-brand-name" style="font-size:0.86rem;">MEDITRACK</span>
+      </a>
+
+      <div class="cinematic-footer-mid">Care that connects.</div>
+
+      <div class="cinematic-footer-links">
+        <a href="#features">Features</a>
+        <a href="#family-care">Family Care</a>
+        <a href="/index.html">Sign In</a>
+        <a href="/index.html?tab=register" data-intro-start>Get Started</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/vendor/lucide/lucide.min.js"></script>
+  <script src="/vendor/gsap/gsap.min.js"></script>
+  <script src="/vendor/gsap/ScrollTrigger.min.js"></script>
+  <script type="module" src="/js/landing.js"></script>
+</body>
+</html>

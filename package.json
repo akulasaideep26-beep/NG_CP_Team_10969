@@ -1,0 +1,13 @@
+{
+  "name": "meditrack-care",
+  "version": "1.0.0",
+  "description": "MediTrack Care – Smart Personal Healthcare Management Software",
+  "private": true,
+  "scripts": {
+    "install:all": "cd backend && npm install",
+    "init-db": "cd backend && npm run init-db",
+    "start": "cd backend && npm start",
+    "dev": "cd backend && npm run dev",
+    "test": "cd backend && npm test"
+  }
+}

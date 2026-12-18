@@ -1,0 +1,257 @@
+/* MediTrack Care – Four Distinct Visual Themes via CSS Custom Properties */
+
+:root,
+[data-theme="soft-lavender"] {
+  --bg-app: #F6F5FB;
+  --bg-surface: #FFFFFF;
+  --bg-surface-soft: #F3EFFE;
+  --bg-surface-blush: #FDF4FA;
+  --bg-surface-ice: #F0F5FF;
+  --bg-inner-row: #FFFFFF;
+  --bg-sidebar: #FFFFFF;
+  --bg-topbar: rgba(255, 255, 255, 0.94);
+  --bg-welcome: linear-gradient(120deg, #F3EFFE 0%, #FCE7F3 100%);
+  --bg-profile-card: linear-gradient(135deg, #F3EFFE 0%, #FDF2F8 100%);
+  --bg-input: #F6F5FB;
+  --bg-badge: #F3EFFE;
+
+  --text-primary: #1E1B2E;
+  --text-secondary: #64607D;
+  --text-muted: #64607D;
+  --text-on-primary: #FFFFFF;
+  --text-sidebar: #3D3856;
+  --text-sidebar-active: #7C3AED;
+  --bg-sidebar-active: #F3EFFE;
+
+  --primary: #7C3AED;
+  --primary-hover: #6D28D9;
+  --primary-soft: rgba(124, 58, 237, 0.12);
+  --accent: #EC4899;
+  --accent-soft: #FCE7F3;
+
+  --success: #10B981;
+  --success-text: #065F46;
+  --success-soft: #ECFDF5;
+  --warning: #F59E0B;
+  --warning-text: #92400E;
+  --warning-soft: #FEF3C7;
+  --danger: #EF4444;
+  --danger-text: #991B1B;
+  --danger-soft: #FEE2E2;
+  --skipped: #6366F1;
+  --skipped-text: #3730A3;
+  --skipped-soft: #EEF2FF;
+  --info: #2563EB;
+  --info-soft: #EFF6FF;
+
+  --border-color: #ECE9F6;
+  --border-strong: #D8D0F2;
+  --shadow-card: 0 4px 20px rgba(30, 27, 46, 0.04);
+  --shadow-elevated: 0 18px 40px rgba(124, 58, 237, 0.14);
+  --radius-card: 18px;
+  --radius-row: 16px;
+  --radius-btn: 12px;
+  --radius-pill: 999px;
+
+  --font-display: 'Plus Jakarta Sans', 'Noto Sans Telugu', 'Noto Sans Devanagari', 'Noto Sans Tamil', 'Noto Sans Kannada', 'Noto Sans Malayalam', 'Noto Sans Bengali', system-ui, sans-serif;
+  --font-body: 'Plus Jakarta Sans', 'Noto Sans Telugu', 'Noto Sans Devanagari', 'Noto Sans Tamil', 'Noto Sans Kannada', 'Noto Sans Malayalam', 'Noto Sans Bengali', system-ui, -apple-system, sans-serif;
+
+  --botanical-opacity: 0;
+}
+
+/* Theme 2: Modern Clinical Blue */
+[data-theme="modern-clinical"] {
+  --bg-app: #F1F5F9;
+  --bg-surface: #FFFFFF;
+  --bg-surface-soft: #F8FAFC;
+  --bg-surface-blush: #ECFEFF;
+  --bg-surface-ice: #EFF6FF;
+  --bg-inner-row: #FFFFFF;
+  --bg-sidebar: #0F2544;
+  --bg-topbar: rgba(255, 255, 255, 0.94);
+  --bg-welcome: linear-gradient(90deg, #0F2544 0%, #164E63 65%, #0D9488 100%);
+  --bg-profile-card: linear-gradient(135deg, #17345E 0%, #114357 100%);
+  --bg-input: #F8FAFC;
+  --bg-badge: #E0F2FE;
+
+  --text-primary: #0F172A;
+  --text-secondary: #334155;
+  --text-muted: #64748B;
+  --text-on-primary: #FFFFFF;
+  --text-sidebar: #CBD5E1;
+  --text-sidebar-active: #FFFFFF;
+  --bg-sidebar-active: rgba(14, 165, 233, 0.25);
+
+  --primary: #0284C7;
+  --primary-hover: #0369A1;
+  --primary-soft: rgba(2, 132, 199, 0.14);
+  --accent: #0D9488;
+  --accent-soft: #CCFBF1;
+
+  --success: #059669;
+  --success-text: #065F46;
+  --success-soft: #D1FAE5;
+  --warning: #F59E0B;
+  --warning-text: #92400E;
+  --warning-soft: #FEF3C7;
+  --danger: #EF4444;
+  --danger-text: #991B1B;
+  --danger-soft: #FEE2E2;
+  --skipped: #6366F1;
+  --skipped-text: #3730A3;
+  --skipped-soft: #EEF2FF;
+  --info: #0284C7;
+  --info-soft: #E0F2FE;
+
+  --border-color: #CBD5E1;
+  --border-strong: #94A3B8;
+  --shadow-card: 0 4px 18px rgba(15, 37, 68, 0.05);
+  --shadow-elevated: 0 14px 32px rgba(15, 37, 68, 0.14);
+  --radius-card: 18px;
+  --radius-row: 14px;
+  --radius-btn: 10px;
+  --radius-pill: 999px;
+
+  --font-display: 'Plus Jakarta Sans', 'Noto Sans Telugu', 'Noto Sans Devanagari', 'Noto Sans Tamil', 'Noto Sans Kannada', 'Noto Sans Malayalam', 'Noto Sans Bengali', sans-serif;
+  --font-body: 'Plus Jakarta Sans', 'Noto Sans Telugu', 'Noto Sans Devanagari', 'Noto Sans Tamil', 'Noto Sans Kannada', 'Noto Sans Malayalam', 'Noto Sans Bengali', system-ui, sans-serif;
+  --botanical-opacity: 0;
+}
+
+[data-theme="modern-clinical"] .welcome-banner,
+[data-theme="modern-clinical"] .welcome-banner h1,
+[data-theme="modern-clinical"] .welcome-banner p,
+[data-theme="modern-clinical"] .welcome-banner .welcome-subtitle {
+  color: #F8FAFC;
+}
+
+[data-theme="modern-clinical"] .welcome-pill {
+  background: rgba(255, 255, 255, 0.16);
+  color: #FFFFFF;
+  border-color: rgba(255, 255, 255, 0.25);
+}
+
+[data-theme="modern-clinical"] .sidebar .profile-mini-card {
+  color: #F8FAFC;
+  border-color: rgba(255, 255, 255, 0.16);
+}
+
+[data-theme="modern-clinical"] .sidebar .profile-mini-card .muted-text,
+[data-theme="modern-clinical"] .sidebar .sidebar-tagline {
+  color: #BAE6FD;
+}
+
+/* Theme 3: Mint Healthcare */
+[data-theme="mint-healthcare"] {
+  --bg-app: #F3FBF8;
+  --bg-surface: #FFFFFF;
+  --bg-surface-soft: #ECFDF5;
+  --bg-surface-blush: #E6FFFA;
+  --bg-surface-ice: #E0F7FA;
+  --bg-inner-row: #FFFFFF;
+  --bg-sidebar: #ECFDF5;
+  --bg-topbar: rgba(255, 255, 255, 0.92);
+  --bg-welcome: linear-gradient(90deg, #D1FAE5 0%, #CCFBF1 100%);
+  --bg-profile-card: linear-gradient(135deg, #D1FAE5 0%, #E6FFFA 100%);
+  --bg-input: #F0FDF9;
+  --bg-badge: #D1FAE5;
+
+  --text-primary: #063729;
+  --text-secondary: #1E5645;
+  --text-muted: #4A7C6D;
+  --text-on-primary: #FFFFFF;
+  --text-sidebar: #14533E;
+  --text-sidebar-active: #FFFFFF;
+  --bg-sidebar-active: #059669;
+
+  --primary: #059669;
+  --primary-hover: #047857;
+  --primary-soft: rgba(5, 150, 105, 0.14);
+  --accent: #0D9488;
+  --accent-soft: #CCFBF1;
+
+  --success: #10B981;
+  --success-text: #065F46;
+  --success-soft: #D1FAE5;
+  --warning: #F59E0B;
+  --warning-text: #92400E;
+  --warning-soft: #FEF3C7;
+  --danger: #EF4444;
+  --danger-text: #991B1B;
+  --danger-soft: #FEE2E2;
+  --skipped: #6366F1;
+  --skipped-text: #3730A3;
+  --skipped-soft: #EEF2FF;
+  --info: #0891B2;
+  --info-soft: #CFFAFE;
+
+  --border-color: #C7EFE0;
+  --border-strong: #99E2C8;
+  --shadow-card: 0 6px 20px rgba(5, 150, 105, 0.06);
+  --shadow-elevated: 0 16px 36px rgba(5, 150, 105, 0.14);
+  --radius-card: 18px;
+  --radius-row: 14px;
+  --radius-btn: 12px;
+  --radius-pill: 999px;
+
+  --font-display: 'Fraunces', 'Noto Sans Telugu', 'Noto Sans Devanagari', 'Noto Sans Tamil', 'Noto Sans Kannada', 'Noto Sans Malayalam', 'Noto Sans Bengali', Georgia, serif;
+  --font-body: 'Plus Jakarta Sans', 'Noto Sans Telugu', 'Noto Sans Devanagari', 'Noto Sans Tamil', 'Noto Sans Kannada', 'Noto Sans Malayalam', 'Noto Sans Bengali', system-ui, sans-serif;
+  --botanical-opacity: 0.14;
+}
+
+/* Theme 4: Dark Premium Medical */
+[data-theme="dark-premium"] {
+  --bg-app: #080E1A;
+  --bg-surface: #111A2E;
+  --bg-surface-soft: #15213B;
+  --bg-surface-blush: #192440;
+  --bg-surface-ice: #102638;
+  --bg-inner-row: #0D1526;
+  --bg-sidebar: #0B1324;
+  --bg-topbar: rgba(11, 19, 36, 0.92);
+  --bg-welcome: linear-gradient(90deg, #13223D 0%, #103B4B 100%);
+  --bg-profile-card: linear-gradient(135deg, #172642 0%, #102D3E 100%);
+  --bg-input: #0D1628;
+  --bg-badge: rgba(34, 211, 238, 0.15);
+
+  --text-primary: #F1F5F9;
+  --text-secondary: #CBD5E1;
+  --text-muted: #94A3B8;
+  --text-on-primary: #06131F;
+  --text-sidebar: #94A3B8;
+  --text-sidebar-active: #22D3EE;
+  --bg-sidebar-active: rgba(34, 211, 238, 0.14);
+
+  --primary: #22D3EE;
+  --primary-hover: #06B6D4;
+  --primary-soft: rgba(34, 211, 238, 0.16);
+  --accent: #38BDF8;
+  --accent-soft: rgba(56, 189, 248, 0.16);
+
+  --success: #34D399;
+  --success-text: #A7F3D0;
+  --success-soft: rgba(52, 211, 153, 0.16);
+  --warning: #FBBF24;
+  --warning-text: #FDE68A;
+  --warning-soft: rgba(251, 191, 36, 0.16);
+  --danger: #F87171;
+  --danger-text: #FECACA;
+  --danger-soft: rgba(248, 113, 113, 0.16);
+  --skipped: #818CF8;
+  --skipped-text: #C7D2FE;
+  --skipped-soft: rgba(99, 102, 241, 0.2);
+  --info: #38BDF8;
+  --info-soft: rgba(56, 189, 248, 0.16);
+
+  --border-color: #233252;
+  --border-strong: #334873;
+  --shadow-card: 0 8px 26px rgba(0, 0, 0, 0.32);
+  --shadow-elevated: 0 20px 44px rgba(0, 0, 0, 0.55);
+  --radius-card: 18px;
+  --radius-row: 14px;
+  --radius-btn: 12px;
+  --radius-pill: 999px;
+
+  --font-display: 'Space Grotesk', 'Noto Sans Telugu', 'Noto Sans Devanagari', 'Noto Sans Tamil', 'Noto Sans Kannada', 'Noto Sans Malayalam', 'Noto Sans Bengali', sans-serif;
+  --font-body: 'Plus Jakarta Sans', 'Noto Sans Telugu', 'Noto Sans Devanagari', 'Noto Sans Tamil', 'Noto Sans Kannada', 'Noto Sans Malayalam', 'Noto Sans Bengali', system-ui, sans-serif;
+  --botanical-opacity: 0;
+}

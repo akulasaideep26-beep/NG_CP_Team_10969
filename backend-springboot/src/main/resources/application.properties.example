@@ -1,0 +1,30 @@
+# MediTrack Care - Spring Boot Configuration Example
+# Copy to application-local.properties or export these environment variables before running.
+
+spring.application.name=meditrack-care-backend
+server.port=4000
+
+# MySQL 8.0 Connection
+DB_HOST=localhost
+DB_PORT=3306
+DB_NAME=meditrack_care
+DB_USER=root
+DB_PASSWORD=your_mysql_password_here
+
+# JWT Security (Use a long random 32+ byte secret)
+JWT_SECRET=replace_with_a_long_random_64_char_secret_string
+JWT_EXPIRATION_MS=604800000
+COOKIE_NAME=meditrack_token
+COOKIE_SECURE=false
+
+# Paths (relative to backend-springboot/)
+APP_ORIGIN=http://localhost:4000,http://localhost:8080,https://localhost,http://localhost,capacitor://localhost
+UPLOAD_DIR=../backend/uploads
+FRONTEND_DIR=../frontend
+VENDOR_DIR=../backend/node_modules
+TESSDATA_DIR=../backend
+
+# Optional Integrations
+GEMINI_API_KEY=
+VAPID_PUBLIC_KEY=
+VAPID_PRIVATE_KEY=

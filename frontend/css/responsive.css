@@ -1,0 +1,381 @@
+/* MediTrack Care – Responsive Adaptation (Desktop > 768px Untouched, Native Flutter Mobile <= 768px) */
+
+.mobile-appbar-brand {
+  display: none;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.92rem;
+  color: var(--text-primary);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+html[data-view="phone"] .mobile-appbar-brand {
+  display: inline-flex;
+}
+
+.mobile-appbar-brand .mobile-brand-badge {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  padding: 3px;
+  background: #FFFFFF;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.mobile-appbar-brand .mobile-brand-badge img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+@media (max-width: 1200px) {
+  .dashboard-3col {
+    grid-template-columns: 1fr 1fr;
+  }
+  .dashboard-3col > .stack-col:first-child {
+    grid-column: 1 / -1;
+  }
+  .grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 960px) {
+  .kpi-grid-4,
+  .grid-3,
+  .medinfo-split,
+  .split-asymmetric,
+  .donut-with-counts,
+  .chat-shell {
+    grid-template-columns: 1fr;
+  }
+  .topbar-clock {
+    display: none;
+  }
+}
+
+/* Native Flutter Mobile Experience (<= 768px ONLY) */
+@media (max-width: 768px) {
+  html,
+  body {
+    max-width: 100vw;
+    overflow-x: hidden;
+  }
+
+  .app-viewport-host,
+  .app-shell,
+  .main-wrapper,
+  .page-content,
+  .card,
+  .welcome-banner,
+  .inner-row-card {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .app-shell {
+    overflow-x: hidden;
+  }
+
+  .sidebar {
+    display: none;
+  }
+
+  .sidebar.mobile-open {
+    display: flex;
+    position: fixed;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: min(280px, 84vw);
+    z-index: 95;
+    box-shadow: var(--shadow-elevated);
+  }
+
+  .mobile-menu-toggle {
+    display: inline-flex;
+  }
+
+  /* Compact Native Flutter AppBar (56px) — Fits <= 360px/390px cleanly */
+  .topbar {
+    height: 56px;
+    min-height: 56px;
+    padding: 6px 10px;
+    gap: 6px;
+    flex-wrap: nowrap;
+    width: 100%;
+    max-width: 100vw;
+  }
+
+  .topbar-left {
+    flex: 0 1 auto;
+    min-width: 0;
+    gap: 5px;
+    overflow: hidden;
+  }
+
+  .sidebar-toggle-btn {
+    width: 32px;
+    height: 32px;
+    min-height: 32px;
+    font-size: 1.1rem;
+    flex-shrink: 0;
+  }
+
+  .mobile-appbar-brand {
+    display: inline-flex;
+    font-size: 0.84rem;
+    gap: 6px;
+    flex-shrink: 0;
+  }
+
+  .mobile-appbar-brand .mobile-brand-badge {
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    padding: 3px;
+    background: #FFFFFF;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .mobile-appbar-brand .mobile-brand-badge img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+  }
+
+  .topbar-search-form {
+    display: none;
+  }
+
+  .topbar-controls {
+    flex-shrink: 0;
+    min-width: 0;
+    gap: 5px;
+    margin-left: auto;
+    flex-wrap: nowrap;
+  }
+
+  #topbarLangSelect.select-pill {
+    max-width: 68px;
+    min-height: 34px;
+    height: 34px;
+    padding: 2px 5px;
+    font-size: 0.72rem;
+  }
+
+  .topbar-controls .icon-circle-btn {
+    width: 34px;
+    height: 34px;
+    min-height: 34px;
+  }
+
+  .user-pill-btn {
+    width: 34px;
+    height: 34px;
+    min-height: 34px;
+    padding: 0;
+    justify-content: center;
+    border-radius: 50%;
+    gap: 0;
+  }
+
+  .user-pill-name,
+  .user-pill-btn svg {
+    display: none;
+  }
+
+  /* Uniform 14px horizontal padding + 84px bottom clearance for Bottom Nav & AI Help */
+  .main-wrapper {
+    min-width: 0;
+    padding-bottom: 0;
+  }
+
+  .page-content,
+  main#pageContent {
+    padding: 14px 14px 84px;
+    gap: 14px;
+  }
+
+  .kpi-grid-4,
+  .grid-4,
+  .grid-3,
+  .grid-2,
+  .form-grid,
+  .auth-container {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .card {
+    padding: 16px;
+    border-radius: 16px;
+  }
+
+  .welcome-banner {
+    padding: 16px;
+    border-radius: 16px;
+    gap: 12px;
+  }
+
+  .welcome-banner h1 {
+    font-size: 1.32rem;
+  }
+
+  .welcome-emblem {
+    width: 48px;
+    height: 48px;
+  }
+
+  /* Exact Mobile Widget Stack Order */
+  .dashboard-3col {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .dashboard-3col > .stack-col {
+    display: contents;
+  }
+
+  #dashCurrentDueCard {
+    order: 1;
+  }
+
+  #skippedMedicinesCard {
+    order: 2;
+  }
+
+  #skippedMedicinesCard.skipped-card-empty {
+    display: none;
+  }
+
+  #dashUpcomingCard {
+    order: 3;
+  }
+
+  #dashStatusCard {
+    order: 4;
+  }
+
+  #dashChatCard {
+    order: 5;
+  }
+
+  #dashMealCard {
+    order: 6;
+  }
+
+  /* Current Due Dose: Single 3-Column Equal-Width Action Row */
+  .due-dose-actions {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    width: 100%;
+  }
+
+  .due-dose-actions .btn {
+    min-height: 42px;
+    height: 42px;
+    padding: 4px 6px;
+    font-size: 0.78rem;
+    white-space: nowrap;
+    width: 100%;
+    min-width: 0;
+  }
+
+  /* Touch-friendly controls */
+  .btn,
+  .form-control,
+  .select-pill,
+  .nav-item,
+  .alarm-btn-yes,
+  .alarm-btn-snooze,
+  .alarm-btn-skip {
+    min-height: 42px;
+  }
+
+  /* Fixed Flutter-Style Bottom Navigation Bar (64px) */
+  .mobile-bottom-nav {
+    display: flex;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 64px;
+    background: var(--bg-surface);
+    border-top: 1px solid var(--border-color);
+    box-shadow: 0 -6px 20px rgba(30, 27, 46, 0.08);
+    padding: 4px 4px env(safe-area-inset-bottom, 4px);
+    z-index: 70;
+    justify-content: space-around;
+    align-items: center;
+  }
+
+  .mobile-bottom-nav a,
+  .mobile-bottom-nav button {
+    flex: 1;
+    height: 54px;
+    min-height: 44px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    padding: 4px 2px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    border-radius: 12px;
+    text-decoration: none;
+  }
+
+  .mobile-bottom-nav a.active {
+    color: var(--primary);
+    background: var(--bg-surface-soft);
+  }
+
+  /* Floating AI Help Button clear of Bottom Nav & edges */
+  .chatbot-root {
+    right: 14px;
+    bottom: 76px;
+    z-index: 80;
+  }
+
+  .chatbot-fab {
+    min-height: 44px;
+    padding: 0 14px;
+    font-size: 0.82rem;
+  }
+
+  .chatbot-panel {
+    width: calc(100vw - 28px);
+    max-width: 370px;
+  }
+
+  .week-strip {
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 4px;
+  }
+
+  .chat-composer-bar {
+    padding: 10px 12px;
+  }
+}
